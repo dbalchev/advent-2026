@@ -1,0 +1,26 @@
+{
+	"Advent of Code Main": {
+		"prefix": "aoc",
+		"body": [
+			"use std::io;",
+			"use advent_2026::dump;",
+			"",
+			"fn main() -> anyhow::Result<()> {",
+			"\tlet stdin = io::stdin();",
+			"\t$0",
+			"\tOk(())",
+			"}"
+		],
+		"description": "Advent of Code main template with stdin and dump!"
+	},
+	"Advent of Code Binary": {
+		"prefix": "aocbin",
+		"body": [
+			"[[bin]]",
+			"name = \"day${1:01}\"",
+			"path = \"src/bin/day${1:01}.rs\"",
+			"$0"
+		],
+		"description": "Add a [[bin]] entry for Advent of Code day XX"
+	}
+}

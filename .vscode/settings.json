@@ -1,0 +1,13 @@
+{
+    "rust-analyzer.completion.snippets.custom": {
+        "dump": {
+            "postfix": "dump",
+            "body": [
+                "dump!(${receiver})"
+            ],
+            "description": "Wrap expression in advent_2026::dump!(...)",
+            "requires": "advent_2026::dump",
+            "scope": "expr"
+        }
+    }
+}
