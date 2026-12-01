@@ -16,9 +16,11 @@ pub fn is_dump_enabled() -> bool {
 
 #[macro_export]
 macro_rules! dump{
-    ($var_name:ident) => {
+    ($($expr_desc:expr),+) => {
         if $crate::dump::is_dump_enabled() {
-            println!(concat!(stringify!($var_name), "={:?}"), $var_name);
+            println!(concat!(
+                $(stringify!($expr_desc), "={:?} ",)+
+            ), $($expr_desc),+);
         }
     }
 }
