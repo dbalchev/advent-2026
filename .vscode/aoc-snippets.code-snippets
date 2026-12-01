@@ -22,5 +22,12 @@
 			"$0"
 		],
 		"description": "Add a [[bin]] entry for Advent of Code day XX"
+	},
+	"anyhow::Result": {
+		"prefix": "ares",
+		"body": [
+			"anyhow::Result<$1>$0"
+		],
+		"description": "Adds an anyhow::Result"
 	}
 }
