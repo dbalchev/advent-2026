@@ -22,6 +22,9 @@ fn main() -> anyhow::Result<()> {
 
     let out_a = pairs[0].0 * pairs[1].0 * pairs[2].0;
     println!("out_a = {}", out_a);
+    pairs.reverse();
+    let out_b = pairs[0].0 * pairs[1].0 * pairs[2].0;
+    println!("out_b = {}", out_b);
 
     Ok(())
 }
