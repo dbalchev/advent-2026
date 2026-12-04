@@ -27,5 +27,5 @@ fn calc_steps(char_seq: &[u8], bline: &[u8]) -> usize {
             current_index += 1;
         }
     }
-    return current_index;
+    current_index
 }
